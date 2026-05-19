@@ -1,0 +1,14 @@
+{
+  "name": "ded-monitor-web",
+  "version": "2.0.0",
+  "description": "DED-Monitor — Frontend Web TypeScript modulaire",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && tsc",
+    "typecheck": "tsc --noEmit",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

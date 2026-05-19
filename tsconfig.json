@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    /* ── Cible & Module ─────────────────────────────────────────── */
+    "target": "ES2020",
+    "module": "ES2020",
+    "moduleResolution": "bundler",
+
+    /* ── Sortie ─────────────────────────────────────────────────── */
+    "outDir": "./dist",
+    "rootDir": "./src",
+
+    /* ── Rigueur TypeScript ─────────────────────────────────────── */
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+
+    /* ── Interopérabilité ───────────────────────────────────────── */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+
+    /* ── Qualité ────────────────────────────────────────────────── */
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* ── Déclarations ───────────────────────────────────────────── */
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+
+    /* ── Lib DOM ────────────────────────────────────────────────── */
+    "lib": ["ES2020", "DOM", "DOM.Iterable"]
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}
